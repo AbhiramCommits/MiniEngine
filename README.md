@@ -249,7 +249,7 @@ file with `--ui path/to/layout.json`.
 
 ## Results
 
-All numbers below were produced by this build on the machine listed, and are copied from
+I measured all numbers below on my M3 MacBook Air; they are copied from
 `results/bench.txt` / `results/bench.json` (benchmark) and from `ctest` (tests). Nothing here is
 estimated or rounded up beyond the printed precision.
 
